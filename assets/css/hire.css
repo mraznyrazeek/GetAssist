@@ -1,0 +1,69 @@
+
+.ratings {
+     background-color: #fff;
+ }
+
+.product-rating {
+     font-size: 50px
+ }
+
+.stars i {
+     font-size: 18px;
+     color: #28a745
+ }
+
+.rating-text {
+     margin-top: 10px
+ }
+
+nav a{
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+}
+
+nav ul {
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  left: 78%;
+  font-size: 20px;
+}
+
+.input-group{
+  position: relative;
+  padding-bottom: 40%;
+}
+.about{ 
+  color: black;
+  text-align: center;
+  font-size: 18px;
+  line-height: 25px;
+  padding: 70px;
+}
+.about .p{
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: #696969;
+}
+.service{ 
+  color: black;
+  text-align: center;
+  font-size: 18px;
+  line-height: 25px;
+  padding: 70px;
+}
+.service .p{
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  color: #696969;
+}
+
+.service .row .column {
+  width: 25%;
+  padding: 10px;
+  height: 300px;
+}
+
+.service .row .column img {
+  width: 100%;
+  
+}
